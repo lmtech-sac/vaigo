@@ -1,0 +1,10 @@
+VAIGO ROUTE NODE V2 LIGHT — VALIDAÇÃO
+
+- Python compile: OK
+- seleção Mais rápida por menor ETA: OK
+- Segura desviando de zona verificada: OK
+- proteção de heading/contramão: OK
+- limite de 4 jobs: OK
+- request Mapbox com bearing/continue_straight/avoid_maneuver_radius: OK
+- bundle Segura + Rápida + Smart compartilhando uma única chamada base em trânsito leve: OK
+- trânsito pesado preserva microrrota que entrega ganho real de ETA: OK

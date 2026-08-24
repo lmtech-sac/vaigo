@@ -1,0 +1,10 @@
+VAIGO ROUTE NODE V3 — validações executadas
+
+- py_compile de todos os módulos — OK
+- test_engine_mock.py — OK
+- test_capacity.py: 4 jobs entram; o 5º é recusado — OK
+- test_mapbox_request.py: bearing/continue_straight/avoid_maneuver_radius/exclusões — OK
+- test_bundle_light.py: Segura + Mais rápida + Smart compartilham um pool — OK
+- test_micro_gain.py: microrrota com ganho real de ETA pode vencer — OK
+- validate.py — OK
+- /livez implementado para liveness do Render; /readyz continua readiness do Mapbox.
